@@ -6,7 +6,7 @@ gem "rails", "~> 8.1.4"
 gem "propshaft"
 # Gelistirme ve testte SQLite, canlida (Render) PostgreSQL
 gem "sqlite3", ">= 2.1", group: [ :development, :test ]
-gem "pg", "~> 1.6", group: :production
+gem "pg", "~> 1.7", group: :production
 # Use the Puma web server [https://github.com/puma/puma]
 gem "puma", ">= 5.0"
 # Use JavaScript with ESM import maps [https://github.com/rails/importmap-rails]
